@@ -1,5 +1,5 @@
 REQUERIMIENTOS:
-| Código| Descripción | Usuario|| Desarrollador|
+| Código| Descripción | Usuario|Desarrollador|
 |---|-------------|--------|--------|
 
 |RQ01|El programa tendrá una ventana donde el técnico que fue a realizar la visita podrá registrar la información de la visita |Karen Montaño|Daniel Eraso|
