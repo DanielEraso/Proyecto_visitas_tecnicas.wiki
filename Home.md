@@ -7,3 +7,10 @@ REQUERIMIENTOS:
 | No.| Descripción | check |
 |---|-------------|--------|
 |1|Registrar técnico (Nombre, Cédula, zona, teléfono, tipo de vehículo)|Pendiente|
+|2|Buscar técnico |Pendiente|
+|3|Editar técnico |Pendiente|
+|4|Registrar cita |Pendiente|
+|5|Asignar cita |Pendiente|
+|6|Gestionar cita |Pendiente|
+|7|Eliminar / Cancelar cita |Pendiente|
+
