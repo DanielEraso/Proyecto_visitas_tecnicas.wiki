@@ -2,7 +2,7 @@ REQUERIMIENTOS:
 | Código| Descripción | Usuario|Desarrollador|
 |---|-------------|--------|--------|
 |RQ01|El programa tendrá una ventana donde el técnico que fue a realizar la cita podrá registrar la información de la visita, en la ventana aparecerá el nombre del técnico, hora de entrada, hora de salida, una lista de citas donde por medio de un ID el técnico podrá buscar la cita que atendió. |Karen Montaño|Daniel Eraso|
-|RQ02|El programa tendrá una lista de técnicos donde se podrán ver los trabajadores disponibles y asignarle una visita técnica, la lista tendrá información como el nombre, Cédula, zona, teléfono, tipo de vehículo. |Daniel Eraso|
+|RQ02|El programa tendrá una lista de técnicos donde se podrán ver los trabajadores disponibles y asignarle una visita técnica, la lista tendrá información como el nombre, Cédula, zona, teléfono, tipo de vehículo. |Karen Montaño | Daniel Eraso|
 |RQ03|El programa me debe mostrar la información que el técnico registro cuando cerró la cita técnica, se busca la cita por el ID y se debe mostrar, Nombre del usuario, problema informado por el usuario, nombre del técnico, hora registrada de la cita, hora de salida del técnico de la cita, información de lo que realizó el técnico en la visita.  |Karen Montaño |Daniel Eraso|
 |RQ04|El programa tendrá un loging administrador donde el usuario podrá registrar el técnico, editarlo, eliminarlo. |Karen Montaño |Daniel Eraso|
 |RQ05|El programa tendrá un login para el técnico donde solo podrá registrar la información de la cita y cerrarla |Karen Montaño |Daniel Eraso|
