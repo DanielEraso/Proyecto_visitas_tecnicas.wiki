@@ -1,4 +1,7 @@
 REQUERIMIENTOS:
+
+[REQUERIMIENTOS OFICIALES]()
+
 | Código| Descripción | Usuario|Desarrollador|
 |---|-------------|--------|--------|
 |RQ01|El programa tendrá una ventana donde el técnico que fue a realizar la cita podrá registrar la información de la visita, en la ventana aparecerá el nombre del técnico, hora de entrada, hora de salida, una lista de citas donde por medio de un ID el técnico podrá buscar la cita que atendió. |Karen Montaño|Daniel Eraso|
