@@ -3,6 +3,6 @@ Listado general de casos de uso
 |---|-------------|--------|
 |[CU01](CU01RegistrarInformacionVisita)|Registrar información visita técnica. |Baja|
 |CU02|Asignar visita técnica |Alta|
-|CU03|Buscar cita cerrada |Baja|
+|CU03|Buscar citas |Baja|
 
 
