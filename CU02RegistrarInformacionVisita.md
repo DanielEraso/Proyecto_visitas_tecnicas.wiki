@@ -9,7 +9,7 @@
 | Datos entrada| ID, campo de texto información de la visita |
 | Datos salida| N/A |
 | Actor | Usuario trabajador|
-| Requerimiento  base  | RQ01|
+| Requerimiento  base  | RQ02|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| Se llega haciendo click en el botón registrar viaje. |
