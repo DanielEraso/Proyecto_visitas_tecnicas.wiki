@@ -27,6 +27,6 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 5. Los datos no son correctos | 3.1. No digito correctamente |
-|  | 3.2. Mensaje en pantalla "Datos incorrecto"|
-|  | 3.3. Volver a ingresar usuario y contraseña|
+| 5. Los datos no son correctos | 5.1. No digito correctamente |
+|  | 5.2. Mensaje en pantalla "Datos incorrecto"|
+|  | 5.3. Volver a ingresar usuario y contraseña|
