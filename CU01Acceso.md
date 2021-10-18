@@ -12,8 +12,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| Se llega haciendo click en el botón registrar viaje. ![Mackup2](https://user-images.githubusercontent.com/90293648/137649910-a30dc669-0c86-48a9-a230-175d7d4cb885.PNG)
-
+| Mockup| Se llega haciendo click en el botón registrar viaje. ![Mackup2](https://user-images.githubusercontent.com/90293648/137650023-d85318cb-c889-4aef-a5f5-bb9c998ade02.png)
 ## Flujo
 
 | Actor | Sistema|
