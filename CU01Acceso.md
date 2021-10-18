@@ -1,4 +1,4 @@
-### Acceder
+### Acceso
 ## Identificación
 
 | Campo| Información|
