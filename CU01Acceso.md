@@ -17,16 +17,16 @@
 
 | Actor | Sistema|
 | -----| ---- |
-| 1. Digita los datos |  |
-| 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que las fechas sean mayores a hoy|
-| | 5. Persistir la información, y devolver mensaje de éxito |
-| | 6. Mostrar en pantalla el mensaje de éxito |
+| 1. Digita el nombre del usuario |  |
+| 2. Digita la contraseña|  |
+| 3. Hacer click sobre “Acceder”|4. Validar que los campos no estén vacíos|
+| | 5.Validar si los datos son correctos |
+| | 6. Persiste la información |
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 3. Los datos no son vacíos | 3.1. No almaceno  |
-|  | 3.2. Mensaje en pantalla "Datos vacíos"|
-|  | 3.3. Volver a la pantalla de almacenar|
+| 5. Los datos no son correctos | 3.1. No digito correctamente |
+|  | 3.2. Mensaje en pantalla "Datos incorrecto"|
+|  | 3.3. Volver a ingresar usuario y contraseña|
