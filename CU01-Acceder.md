@@ -4,7 +4,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Daniel Eraso - 15/10/2021 |
-| Nombre | Acceso citas técnicas |
+| Nombre | Acceder citas técnicas |
 | Descripción | Los usuarios deben acceder con su nombre de usuario y contraseña respectivos y deberán darle click en el boton "acceder". Si los datos son correctos ingresara al sistema, de lo contrario aparecerá un mensaje "datos incorrectos" para que borre y vuelva a intentar el ingreso   |
 | Datos entrada| Nombre de usuario, Contraseña |
 | Datos salida| N/A |
