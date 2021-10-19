@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ02|
 | Precondiciones  |El usuario tiene que acceder al programa y ser administrador|
 | Postcondiciones | N/A |
-| Mockup|  ![Mackup CU02](https://user-images.githubusercontent.com/90293648/137852081-4b85f084-c5c2-475a-ae2d-b94748385521.png)
+| Mockup|  ![Mackup CU02](https://user-images.githubusercontent.com/90293648/137857778-36338821-e2f9-4f67-8a71-d0eca62b0d33.png)
 ## Flujo
 
 | Actor | Sistema|
