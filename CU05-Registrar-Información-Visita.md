@@ -10,9 +10,9 @@
 | Datos salida| N/A |
 | Actor | Usuario trabajador|
 | Requerimiento  base  | RQ05|
-| Precondiciones  | N/A|
+| Precondiciones  | Tener una visita técnica asignada, haber atendido la visita técnica|
 | Postcondiciones | N/A |
-| Mockup|  |
+| Mockup| ![Makcup CU05](https://user-images.githubusercontent.com/90293648/137990507-bfd2d700-8da1-46be-9b7d-412fbb276d10.png) |
 
 ## Flujo
 
