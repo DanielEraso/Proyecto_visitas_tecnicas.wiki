@@ -4,7 +4,8 @@ Listado general de casos de uso
 |[CU01](CU01-Acceder)|Acceder |Alta|
 |[CU02](CU02-Registrar-visita-técnica)|Registrar visita técnica |Alta|
 |[CU03](CU03-Asignar-visitas-técnicas)|Asignar visitas técnicas |Alta|
-|[CU04](CU04-Registrar-Informacion-Visita)|Registrar información visita técnica. |Baja|
+|[CU04](CU04-Opciones-visitas-técnicas)|Asignar visitas técnicas |Alta|
+|[CU05](CU05-Registrar-Informacion-Visita)|Registrar información visita técnica. |Baja|
 |CU03|Asignar visita técnica |Alta|
 |CU04|Buscar citas |Baja|
 
