@@ -12,13 +12,13 @@
 | Requerimiento  base  | RQ03|
 | Precondiciones  | Tiene que existir una cita técnica y técnico disponibles|
 | Postcondiciones | N/A |
-| Mockup|  ![Mackup CU03](https://user-images.githubusercontent.com/90293648/137835808-9f901043-bd28-414d-bdbd-17eb5f581a32.png)
+| Mockup|  ![Mackup CU03](https://user-images.githubusercontent.com/90293648/137858343-6ba23e85-6761-4b33-952f-407c7b674dff.png)
 ## Flujo
 
 | Actor | Sistema|
 | -----| ---- |
 | 1. Hacer click sobre un técnico disponible|  |
-| 2. Hacer click sobre “Asignar cita”| 4. Selecciona un técnico disponible al azar |
+| 2. Hacer click sobre “Asignar visita”| 4. Selecciona un técnico disponible al azar |
 
 
 
@@ -26,6 +26,6 @@
 
 | Paso | Solución|
 | -----| ---- |
-| 4. No se pudo asignar la cita | 4.1. No se selecciono un técnico |
+| 4. No se pudo asignar la visita | 4.1. No se selecciono un técnico |
 |  | 4.2. Mensaje en pantalla "No se selecciono un técnico"|
 |  | 4.3. Seleccionar un técnico |
