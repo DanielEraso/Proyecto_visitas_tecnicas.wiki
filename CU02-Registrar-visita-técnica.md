@@ -23,7 +23,7 @@
 | 4. Digita hora  | |
 | 5. Selecciona fecha de atención | |
 | 6. Digita la descripción del problema| |
-| 7. Hacer click sobre el botón "Registrar cita" | 8. Guarda la cita |
+| 7. Hacer click sobre el botón "Registrar visita" | 8. Guarda la visita técnica |
 
 ## Excepciones
 
