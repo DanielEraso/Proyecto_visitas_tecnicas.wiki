@@ -18,14 +18,14 @@
 | Actor | Sistema|
 | -----| ---- |
 | 1. Hacer click sobre un técnico disponible|  |
-| 2. Hacer click sobre “Asignar cita”|  |
-| 3. Hacer click sobre “Asignar cita”| 4. Selecciona un técnico disponible al azar |
+| 2. Hacer click sobre “Asignar cita”| 4. Selecciona un técnico disponible al azar |
+
 
 
 ## Excepciones
 
 | Paso | Solución|
 | -----| ---- |
-| 5. Los datos no son correctos | 5.1. No digito correctamente |
-|  | 5.2. Mensaje en pantalla "Datos incorrecto"|
-|  | 5.3. Volver a ingresar usuario y contraseña|
+| 4. No se pudo asignar la cita | 4.1. No se selecciono un técnico |
+|  | 4.2. Mensaje en pantalla "No se selecciono un técnico"|
+|  | 4.3. Seleccionar un técnico |
