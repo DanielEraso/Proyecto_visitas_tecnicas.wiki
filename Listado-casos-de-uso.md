@@ -9,4 +9,5 @@ Listado general de casos de uso
 |CU06|Descripcion visita técnica |Baja|
 |CU07|Buscar visitas técnicas |Baja|
 
+![Modelo CU](https://user-images.githubusercontent.com/90293648/137994158-0da47c11-e1db-4673-b34c-459c46f8eb49.png)
 
