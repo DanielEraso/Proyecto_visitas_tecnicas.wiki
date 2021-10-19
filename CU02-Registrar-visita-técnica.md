@@ -5,7 +5,7 @@
 | -----| ---- |
 | Autor | Daniel Eraso - 15/10/2021 |
 | Nombre | Registrar visita técnica |
-| Descripción | Se mostrara una ventana donde el usuario administrador podrá registrar la visita técnica llenando los campos solicitados que son: Nombre, dirección, teléfono, descripción del problema, fecha y hora en que el técnico podrá realizar la visita. Después de llenar estos campos el usuario administrador podrá darle en el botón "Registrar cita" para que se guarde  |
+| Descripción | Se mostrara una ventana donde el usuario administrador podrá registrar la visita técnica llenando los campos solicitados que son: Nombre, cedula, dirección, teléfono, descripción del problema, fecha y hora en que el técnico podrá realizar la visita. Después de llenar estos campos el usuario administrador podrá darle en el botón "Registrar cita" para que se guarde  |
 | Datos entrada| Nombre, Dirección, teléfono, fecha, hora, descripción del problema|
 | Datos salida| N/A |
 | Actor | Usuario administrador|
