@@ -3,16 +3,16 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | Daniel Eraso - 03/10/2021 |
+| Autor | Daniel Eraso - 15/10/2021 |
 | Nombre | Registrar información visita técnica |
 | Descripción | El programa tendrá una ventana donde el técnico que fue a realizar la cita podrá registrar la información de la visita, en la ventana aparecerá el nombre del técnico, hora de entrada, hora de salida, una lista de citas donde por medio de un ID el técnico podrá buscar la cita que atendió.  |
 | Datos entrada| ID, campo de texto información de la visita |
 | Datos salida| N/A |
 | Actor | Usuario trabajador|
-| Requerimiento  base  | RQ02|
+| Requerimiento  base  | RQ05|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| Se llega haciendo click en el botón registrar viaje. |
+| Mockup|  |
 
 ## Flujo
 
