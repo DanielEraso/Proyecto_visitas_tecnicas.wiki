@@ -12,7 +12,7 @@
 | Requerimiento  base  | RQ03|
 | Precondiciones  | Tiene que existir una cita técnica y técnico disponibles|
 | Postcondiciones | N/A |
-| Mockup|  ![Mackup CU03](https://user-images.githubusercontent.com/90293648/137858343-6ba23e85-6761-4b33-952f-407c7b674dff.png)
+| Mockup|  ![Mackup CU03](https://user-images.githubusercontent.com/90293648/137859545-a356c09b-2e23-40b8-8b8b-567ca9a9ebb0.png)
 ## Flujo
 
 | Actor | Sistema|
