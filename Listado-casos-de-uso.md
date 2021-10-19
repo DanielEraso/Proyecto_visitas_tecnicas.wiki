@@ -7,6 +7,6 @@ Listado general de casos de uso
 |[CU04](CU04-Opciones-visitas-técnicas)|Opciones visitas técnicas |Media|
 |[CU05](CU05-Registrar-Información-Visita)|Registrar información visita técnica. |Baja|
 |CU06|Descripcion visita técnica |Baja|
-|CU04|Buscar visitas técnicas |Baja|
+|CU07|Buscar visitas técnicas |Baja|
 
 
