@@ -13,7 +13,7 @@ REQUISITOS:
 |5|Gestionar cita |Pendiente|
 |6|Buscar cita |Pendiente|
 
-CLIENTE: 
+CLIENTE: Karen Montaño
 
 INGENIERO: Daniel Felipe Eraso Acero
 
