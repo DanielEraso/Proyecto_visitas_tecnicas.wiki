@@ -13,7 +13,9 @@ REQUISITOS:
 |5|Gestionar cita |Pendiente|
 |6|Buscar cita |Pendiente|
 
+CLIENTE: 
 
+INGENIERO: Daniel Felipe Eraso Acero
 
 
 
