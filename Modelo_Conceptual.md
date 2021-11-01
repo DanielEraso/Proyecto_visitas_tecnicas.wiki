@@ -1,1 +1,1 @@
-En proceso
+![Modelo conceptual](https://user-images.githubusercontent.com/90293648/139753122-164bd77c-e24b-4e44-8756-21cb2089d05f.png)
