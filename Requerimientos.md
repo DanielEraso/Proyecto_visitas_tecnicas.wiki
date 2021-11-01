@@ -4,7 +4,7 @@ REQUERIMIENTOS:
 
 | Código| Descripción | Usuario|Desarrollador|
 |---|-------------|--------|--------|
-|RQ01|El programa tendrá un acceso administrador donde el usuario podrá registrar el técnico, editarlo, eliminarlo, registrar visita, editar visita, eliminar visita, asignar visita. También tendrá un acceso para los técnicos donde solo podrán consultar sus visitas asignadas y registrar la información de la visita técnica. |Karen Montaño|Daniel Eraso|
+|RQ01|El programa tendrá un acceso administrador donde el usuario podrá asignar el técnico, editarlo, eliminarlo, registrar visita, editar visita, eliminar visita, asignar visita. También tendrá un acceso para los técnicos donde solo podrán consultar sus visitas asignadas y registrar la información de la visita técnica. |Karen Montaño|Daniel Eraso|
 |RQ02|El programa tendrá una ventana donde el usuario administrador podrá registrar la visita con el nombre de usuario, cedula, dirección, teléfono, descripción del problema, fecha y la hora en que el técnico podrá realizar la visita técnica. |Karen Montaño | Daniel Eraso|
 |RQ03|El programa tendrá una lista de técnicos donde se podrán ver los trabajadores disponibles y asignarle una visita técnica, la lista tendrá información de la cedula y el nombre del técnico. |Karen Montaño |Daniel Eraso|
 |RQ04|El usuario administrador podrá cancelar o editar la visita, después de acceder con su usuario y contraseña, le aparecerá una lista de visitas las cuales podrá seleccionarla o buscarla por el ID para cancelarla o editarla. |Karen Montaño |Daniel Eraso|
