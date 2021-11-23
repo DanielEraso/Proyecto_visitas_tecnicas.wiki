@@ -14,6 +14,13 @@ Resultado
 
 Test
 
+![TestCrearVisitaTecnica](https://user-images.githubusercontent.com/90293648/143086041-54e835e8-28d2-4eba-b96d-9b3e99ca0b2c.PNG)
+
+Resultado
+![RCrearVisitaTecnica](https://user-images.githubusercontent.com/90293648/143086058-b1fde34c-4329-48e8-bf8c-4b23cdf35ddc.PNG)
+
+Test
+
 ![TestConsultarTodasVisitasTecnicas](https://user-images.githubusercontent.com/90293648/143083418-5a8a5465-1377-496b-9116-984eb3aaae0a.PNG)
 
 Resultado
