@@ -4,23 +4,27 @@ De acuerdo con lo anterior, se contempla el uso de PostgreSQL.
 
 |Visitatecnica|
 |---|
-|Id|
-|nombreUsuario|
+|id|
+|nombre_cliente|
+|cedula|
 |direccion|
 |telefono|
-|fecha|
-|hora|
+|hora_inicio|
+|hora_fin|
 |descripcion|
 
 
-|UsuarioAdministrador|
+|Usuario|
 |---|
-|usuario|
+|id|
+|nombre|
+|apellido|
+|telefono|
+|correo|
+|nombreUsuario|
+|esAdmin|
 |contraseña|
 
 
-|UsuarioTecnico|
-|---|
-|usuario|
-|contraseña|
+
 
