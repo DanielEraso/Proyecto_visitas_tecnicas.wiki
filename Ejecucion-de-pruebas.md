@@ -1,7 +1,11 @@
 Test
-
 ![TexConexion](https://user-images.githubusercontent.com/90293648/143080009-1111c142-a31f-418e-9f1b-2a3a774c0eb4.PNG)
 
 Resultado
-
 ![RConexion](https://user-images.githubusercontent.com/90293648/143080079-677db215-7c1a-453c-95b6-b2712e77d70c.PNG)
+
+Test
+![TestCrearUsuario](https://user-images.githubusercontent.com/90293648/143080794-3da3a2cc-d0ff-4d26-9458-d5467c0bd9c2.PNG)
+
+Resultado
+![RCrearUsuario](https://user-images.githubusercontent.com/90293648/143080813-3cc94954-a329-480f-a95a-0988c17ffbba.PNG)
