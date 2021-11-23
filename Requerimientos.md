@@ -1,6 +1,6 @@
 REQUERIMIENTOS:
 
-[REQUERIMIENTOS OFICIALES](https://github.com/DanielEraso/Proyecto_citas_tecnicas/files/7247792/Requerimientos.pdf)
+[REQUERIMIENTOS OFICIALES](https://github.com/DanielEraso/Proyecto_visitas_tecnicas/files/7585988/Requerimientos.pdf)
 
 | Código| Descripción | Usuario|Desarrollador|
 |---|-------------|--------|--------|
