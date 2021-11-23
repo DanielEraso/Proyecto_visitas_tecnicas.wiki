@@ -11,3 +11,10 @@ Test
 
 Resultado
 ![RCrearUsuario](https://user-images.githubusercontent.com/90293648/143080813-3cc94954-a329-480f-a95a-0988c17ffbba.PNG)
+
+Test
+
+![TestConsultarTodasVisitasTecnicas](https://user-images.githubusercontent.com/90293648/143083418-5a8a5465-1377-496b-9116-984eb3aaae0a.PNG)
+
+Resultado
+![RConsultaTodaVisitaTecnica](https://user-images.githubusercontent.com/90293648/143083431-3ae70cce-aa89-4fd7-bb07-34fb02e86e1d.PNG)
