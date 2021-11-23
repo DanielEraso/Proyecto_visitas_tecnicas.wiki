@@ -6,7 +6,7 @@ Listado general de casos de uso
 |[CU03](CU03-Asignar-visitas-técnicas)|Asignar visitas técnicas |Media|
 |[CU04](CU04-Opciones-visitas-técnicas)|Opciones visitas técnicas |Media|
 |[CU05](CU05-Registrar-Información-Visita)|Registrar información visita técnica. |Baja|
-|[CU06](CU06-Descripcion-Visita-Técnica)|Descripción visita técnica. |Baja|
+|CU06(CU06-Descripcion-Visita-Técnica)|Descripción visita técnica. |Baja|
 |[CU07](CU07-Buscar-Visitas-Técnicas)|Buscar visitas técnicas. |Media|
 
 
