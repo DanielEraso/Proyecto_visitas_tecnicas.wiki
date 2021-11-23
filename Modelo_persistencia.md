@@ -13,7 +13,7 @@ De acuerdo con lo anterior, se contempla el uso de PostgreSQL.
 |hora_fin|
 |descripcion|
 
-|---|
+
 
 |Usuario|
 |---|
