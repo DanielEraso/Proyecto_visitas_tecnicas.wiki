@@ -2,7 +2,7 @@
 
 Aplicación para almacenar visitas técnicas. Agendar cita (la aplicación tiene  2 usuarios el que la asigne ( se asigne automáticamente con los trabajadores disponibles) y el técnico que realizó la visita técnica modifique el requerimiento escribiendo la solución ( Se asigna la cita, se asiste y se hace el comentario).
 
-La aplicación es de tipo web, con lenguaje de programación Java, una base de datos de tipo sqllite, y se utiliza la metodología en cascada.
+La aplicación es de tipo web, con lenguaje de programación Java, una base de datos de tipo postgresql, y se utiliza la metodología en cascada.
 
 
 REQUISITOS:
