@@ -3,7 +3,9 @@ Versión 1
 ![Diagrama de clases](https://user-images.githubusercontent.com/90293648/139774093-548dd6a7-8bb2-47f5-9501-455614a688c7.png)
 
 
-Versión ultima
+Versión 2
 
-![Diagrama de clasess](https://user-images.githubusercontent.com/90293648/143144110-7413104f-f7be-4762-800d-58371308c535.png)
+![Diagrama de clases](https://user-images.githubusercontent.com/90293648/143150431-7ace2501-0dad-4169-807b-96c39c4c7d3a.png)
+
+
 
