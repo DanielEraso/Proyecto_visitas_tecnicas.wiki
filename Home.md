@@ -6,14 +6,14 @@ La aplicación es de tipo web, con lenguaje de programación Java, una base de d
 
 
 REQUISITOS:
-| No.| Descripción | check |
-|---|-------------|--------|
-|1|Registrar cita |Pendiente|
-|2|Asignar cita |Pendiente|
-|3|Editar cita |Pendiente|
-|4|Eliminar / Cancelar cita |Pendiente|
-|5|Gestionar cita |Pendiente|
-|6|Buscar cita |Pendiente|
+| No.| Descripción |
+|---|-------------|
+|1|Registrar cita |
+|2|Asignar cita |
+|3|Editar cita |
+|4|Eliminar / Cancelar cita |
+|5|Gestionar cita |
+|6|Buscar cita |
 
 CLIENTE: Karen Montaño
 
