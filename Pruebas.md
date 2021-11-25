@@ -25,3 +25,7 @@ Test
 
 Resultado
 ![RConsultaTodaVisitaTecnica](https://user-images.githubusercontent.com/90293648/143083431-3ae70cce-aa89-4fd7-bb07-34fb02e86e1d.PNG)
+
+Event Log
+
+![Event Log](https://user-images.githubusercontent.com/90293648/143505141-9a3d60ed-7675-4c38-b0d1-7de5480ec17d.PNG)
