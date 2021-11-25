@@ -5,7 +5,5 @@ Versión 1
 
 Versión 2
 
-![Diagrama de clases](https://user-images.githubusercontent.com/90293648/143150431-7ace2501-0dad-4169-807b-96c39c4c7d3a.png)
 
-
-
+![Diagrama de clases](https://user-images.githubusercontent.com/90293648/143380556-3d766601-8295-4be0-98ad-27d7790df01a.png)
