@@ -1,1 +1,1 @@
-![Mapa de navegación](https://user-images.githubusercontent.com/90293648/143164008-47cc02e3-b922-4bc1-8feb-9cbd146f3996.png)
+![Mapa de navegación](https://user-images.githubusercontent.com/90293648/143386712-944114c5-b758-4b71-ac80-b2df531723a4.png)
